@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stone Paper Scissor Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Stone Paper Scissor</h1>
+        <p class="subtitle">Make Your Choice</p>
+        
+        <!-- Left Side - Game Area -->
+        <div class="game-area">
+            <!-- Circular Game Container -->
+            <div class="circle-container">
+                <div class="buttons-container">
+                    <button class="btn stone" data-choice="stone">
+                        <span class="btn-icon">🪨</span>
+                        <span class="btn-text">Stone</span>
+                    </button>
+                    <button class="btn paper" data-choice="paper">
+                        <span class="btn-icon">📄</span>
+                        <span class="btn-text">Paper</span>
+                    </button>
+                    <button class="btn scissor" data-choice="scissor">
+                        <span class="btn-icon">✂️</span>
+                        <span class="btn-text">Scissor</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Game Rules -->
+            <div class="game-info">
+                <p><strong>Rules:</strong></p>
+                <ul>
+                    <li>Stone beats Scissor</li>
+                    <li>Paper beats Stone</li>
+                    <li>Scissor beats Paper</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Right Side - Results & Scores -->
+        <div class="results-area">
+            <!-- Score Board -->
+            <div class="score-board">
+                <div class="score-item">
+                    <h3>You</h3>
+                    <p class="user-score">0</p>
+                </div>
+                <div class="score-item">
+                    <h3>Computer</h3>
+                    <p class="computer-score">0</p>
+                </div>
+            </div>
+
+            <!-- Game Result Display -->
+            <div class="result-container">
+                <p class="result-text">Let's Play!</p>
+            </div>
+
+            <!-- Player & Computer Choice Display -->
+            <div class="choices-display">
+                <div class="player-choice">
+                    <h4>Your Choice</h4>
+                    <p class="player-choice-text" id="playerChoiceDisplay">-</p>
+                </div>
+                <div class="computer-choice">
+                    <h4>Computer's Choice</h4>
+                    <p class="computer-choice-text" id="computerChoiceDisplay">-</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Reset Button -->
+        <button class="reset-btn" id="resetBtn">Reset Game</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
